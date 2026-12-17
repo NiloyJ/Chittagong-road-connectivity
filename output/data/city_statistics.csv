@@ -1,0 +1,2 @@
+study_area_km2,total_road_length_km,road_density_km_per_km2,road_segments,network_nodes,intersections,dead_ends,blocks_detected,blocks_analysed,boundary_blocks_excluded,mean_block_circularity,median_block_circularity,area_weighted_circularity,mean_road_straightness,analysis_date
+638.5279262683856,3411.9743337082127,5.343500563316152,27574,22109,15750,6351,4955,4926,29,0.5782539580024985,0.6208932510752128,0.542038767808301,0.9193158081465893,2026-12-13T17:27:01

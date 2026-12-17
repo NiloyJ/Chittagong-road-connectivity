@@ -1,0 +1,28 @@
+CHITTAGONG ROAD INTELLIGENCE
+============================
+
+Generated: 2026-12-13 14:55:54.259462
+
+Data source: OpenStreetMap
+
+Network type: drive_service
+
+Study boundary:
+West: 91.72
+South: 22.2
+East: 91.92
+North: 22.48
+
+Study CRS: EPSG:4326
+Metric CRS: EPSG:32646
+
+Minimum block area: 100 m2
+Maximum block area: 2000000 m2
+
+Hexagon radius: 620 metres
+
+The boundary is an approximate rectangular study extent,
+not an official administrative boundary.
+
+All measurements depend on the completeness of the
+OpenStreetMap data available at the extraction date.

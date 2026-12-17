@@ -1,0 +1,1 @@
+Locality results are nearest-geocoded-centre catchments, not official neighbourhood polygons. Centres are geocoded with OpenStreetMap Nominatim. Each block and road is assigned to its nearest centre. Circularity = 4*pi*area/perimeter^2. The study extent is a rectangle, not the official City Corporation boundary.
